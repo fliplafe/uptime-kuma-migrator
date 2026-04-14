@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# secrets / env
+.env
+.env.*
+!.env.example
+
+# backups (may contain hostnames, tokens, credentials)
+*.backup.json
+backup-*.json
+uptime-kuma-backup-*.json
+backups/
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# logs
+*.log
+npm-debug.log*
+
+# claude code session
+.claude/
+
+# misc
+tmp/
+*.tmp

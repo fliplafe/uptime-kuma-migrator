@@ -1,0 +1,42 @@
+{
+  "name": "uptime-kuma-migrator",
+  "version": "1.0.0",
+  "description": "Export, import and migrate Uptime Kuma 2.x configuration (monitors, notifications, proxies, docker hosts) over Socket.IO.",
+  "license": "MIT",
+  "author": "fliplafe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fliplafe/uptime-kuma-migrator.git"
+  },
+  "homepage": "https://github.com/fliplafe/uptime-kuma-migrator#readme",
+  "bugs": {
+    "url": "https://github.com/fliplafe/uptime-kuma-migrator/issues"
+  },
+  "keywords": [
+    "uptime-kuma",
+    "backup",
+    "restore",
+    "migration",
+    "monitoring",
+    "socket.io"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "lib/kuma-client.js",
+  "bin": {
+    "kuma-export": "bin/export.js",
+    "kuma-import": "bin/import.js",
+    "kuma-migrate": "bin/migrate.js"
+  },
+  "scripts": {
+    "export": "node bin/export.js",
+    "import": "node bin/import.js",
+    "migrate": "node bin/migrate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "socket.io-client": "^4.8.3"
+  }
+}
